@@ -315,6 +315,12 @@
 
     }
 
+    .works-group:hover { transform: none; }
+    .extra-list { list-style: none; margin: 20px 0 0; padding: 0; }
+    .extra-list a { display: block; padding: 12px 0 0; border-top: 1px solid rgba(216, 185, 106, .35); }
+    .extra-name { color: #f3e7bf; }
+    .extra-list a:hover .extra-name, .extra-list a:focus-visible .extra-name { text-decoration: underline; }
+    .extra-label { display: block; font-size: 12px; }
   </style>
 </head>
 
@@ -363,18 +369,19 @@
     <div class="works">
 
 
-      <div class="work">
-        <h2 class="work-title">番外編</h2>
+      <section class="work works-group" aria-labelledby="extra-title">
+        <h2 class="work-title" id="extra-title">番外編</h2>
         <p class="work-meta">EXTRA</p>
         <p class="work-description">本編外の番外編や補足エピソードなど。</p>
-        <span class="work-status">番外編</span>
-      </div>
-
-      <a class="work" href="novel/other/halloween.html">
-        <h2 class="work-title">星を知る人の驚かせ方</h2>
-        <p class="work-meta">『星をみつけるおはなし』</p>
-        <span class="work-status">ハロウィン番外編</span>
-      </a>
+        <ul class="extra-list">
+          <li>
+            <a href="novel/other/halloween.html">
+              <span class="extra-name">星を知る人の驚かせ方</span>
+              <span class="extra-label">『星をみつけるおはなし』 / ハロウィン番外編</span>
+            </a>
+          </li>
+        </ul>
+      </section>
 
 
       <a
